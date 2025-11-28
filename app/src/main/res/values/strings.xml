@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">RestaurantesApp</string>
+    <string name="menu_home">Inicio</string>
+    <string name="menu_add">Añadir Restaurante</string>
+    <string name="menu_about">Acerca de</string>
+    <string name="menu_settings">Configuración</string>
+    <string name="nav_header_title">Restaurantes App</string>
+    <string name="nav_header_subtitle">Gestión de Restaurantes</string>
+    <string name="title_activity_formulario">Nuevo Restaurante</string>
+    <string name="title_activity_detalles">Detalles</string>
+    <string name="label_nombre">Nombre</string>
+    <string name="label_categoria">Categoría</string>
+    <string name="label_puntuacion">Puntuación</string>
+    <string name="label_direccion">Dirección</string>
+    <string name="label_telefono">Teléfono</string>
+    <string name="label_descripcion">Descripción</string>
+    <string name="btn_guardar">Guardar</string>
+    <string name="btn_cancelar">Cancelar</string>
+    <string name="msg_campo_requerido">Este campo es requerido</string>
+    <string name="msg_guardado_exito">Restaurante guardado con éxito</string>
+    <string name="msg_confirmar_eliminar">¿Estás seguro de eliminar este restaurante?</string>
+    <string name="btn_si">Sí</string>
+    <string name="btn_no">No</string>
+    <string name="menu_editar">Editar</string>
+    <string name="menu_eliminar">Eliminar</string>
+    <string name="about_msg">Aplicación de gestión de restaurantes v1.0</string>
+    <string name="search_hint">Buscar restaurante...</string>
+    
+    <string-array name="categorias_array">
+        <item>Italiano</item>
+        <item>Japonés</item>
+        <item>Mexicano</item>
+        <item>Bar</item>
+        <item>Cafetería</item>
+        <item>Comida Rápida</item>
+        <item>Otro</item>
+    </string-array>
+</resources>
